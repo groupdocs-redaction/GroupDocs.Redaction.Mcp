@@ -4,7 +4,7 @@ Running list of ideas, planned work, and known limitations for the
 GroupDocs.Redaction MCP server. Grouped by topic. Terse on purpose — each line is
 a ticket, not an essay. `[ ]` = open, `[x]` = shipped (kept for context).
 
-**Current surface (26.9.0):** `redact_text`, `redact_image_area`, `redact_annotations`,
+**Current surface (26.12.0):** `redact_text`, `redact_image_area`, `redact_annotations`,
 `erase_metadata`, `get_document_info`.
 
 ---

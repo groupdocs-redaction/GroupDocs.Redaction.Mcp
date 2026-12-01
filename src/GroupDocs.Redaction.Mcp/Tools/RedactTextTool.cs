@@ -49,7 +49,7 @@ public static class RedactTextTool
             var outputName = $"{baseName}_redacted{ext}";
 
             using var ms = new MemoryStream();
-            redactor.Save(ms, new RasterizationOptions { Enabled = false });
+            redactor.Save(ms, new SaveOptions { RasterizeToPDF = false }); // original format; the RasterizationOptions overload is obsolete since engine 26.10
 
             var savedPath = await storage.WriteFileAsync(outputName, ms.ToArray(), rewrite: true);
             var prefix = licenseManager.IsLicensed ? string.Empty : "[Evaluation mode] Output may include watermarks.\n\n";
