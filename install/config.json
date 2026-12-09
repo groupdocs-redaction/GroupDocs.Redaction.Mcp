@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-redaction/redaction-net-mcp",
   "dockerHubImage": "groupdocs/redaction-net-mcp",
   "testsRepo": "groupdocs-redaction/GroupDocs.Redaction.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-redaction/GroupDocs.Redaction.Mcp",
+  "defaultBranch": "master",
   "command": "dnx",
   "args": ["GroupDocs.Redaction.Mcp", "--yes"],
   "env": {
